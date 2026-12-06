@@ -1,0 +1,20 @@
+# Secrets and local config
+.env
+.env.*
+*.key
+*.pem
+secrets/
+credentials*
+
+# Working data (keep it out of the template)
+data/
+exports/
+evidence/
+*.csv
+*.log
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
